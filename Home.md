@@ -55,7 +55,6 @@ When the reader has completed this Code Pattern, they will understand how to:
 * [Watson Assistant](https://www.ibm.com/watson/developercloud/conversation.html): Create a chatbot with a program that conducts a conversation via auditory or textual methods.
 
 # Featured technologies
-* [Databases](https://en.wikipedia.org/wiki/Database): Repository for storing and managing collections of data.
 * [Node.js](https://nodejs.org/): An open-source JavaScript run-time environment for executing server-side JavaScript code.
 
 # Blog
