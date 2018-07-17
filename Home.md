@@ -53,7 +53,6 @@ When the reader has completed this Code Pattern, they will understand how to:
 # Included components
 * [Google Home](https://support.google.com/googlehome/answer/7029281?hl=en): Powered by the Google Assistant, with [Google Home](https://support.google.com/googlehome/answer/7029281?hl=en) you have command of your music, your home, and your curiosity. Start by saying, for example “Ok Google" or "Hey Google” in English.
 * [Watson Assistant](https://www.ibm.com/watson/developercloud/conversation.html): Create a chatbot with a program that conducts a conversation via auditory or textual methods.
-* [Redis](https://redis.io/): An open-source, in-memory data structure store, used as a database, cache and message broker.
 
 # Featured technologies
 * [Databases](https://en.wikipedia.org/wiki/Database): Repository for storing and managing collections of data.
