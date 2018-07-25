@@ -105,7 +105,7 @@ Basically, my bot just wanted to collect a few rental car reservation details an
 
 With the Watson Assistant digression feature, it was easy. I took a bunch of those content catalog intents (mentioned above), created a folder and gave them each a node to give a response to those common general or customer care intents. I set it to return to the slots node, so the slots node (where I'm collecting car reservation details) can be interrupted by those questions, but will get a reply and will be able to continue prompting for reservation details.
 
-I'm very pleased at how natural the back-and-forth can be with a human-like interaction and with very little effort put into my small dialog. I know my one rental car joke is bad, but when I keep throwing digressions at Watson and he has a clever (or appropriate) response and also keeps asking me "what color"... well I start to call it "he", and I'm kind of proud of the little guy.
+I'm very pleased with how natural the back-and-forth can be with a human-like interaction and with very little effort put into my small dialog. I know my one rental car joke is bad, but when I keep throwing digressions at Watson and he has a clever (or appropriate) response and also keeps asking me "what color"... well I start to call it "he", and I'm kind of proud of the little guy.
 
 I hope you try out the code pattern with Google Assistant and be sure to checkout the Watson Assistant content catalog and digression feature.
 
